@@ -1,6 +1,6 @@
 {
-  "week": 1,
-  "week_monday": "2026-11-23",
+  "week": 2,
+  "week_monday": "2026-11-30",
   "deliveries": {
     "2026-11-18": {
       "lesson_id": 3,
@@ -33,6 +33,10 @@
     "2026-11-27": {
       "lesson_id": 10,
       "status": "sent"
+    },
+    "2026-11-30": {
+      "lesson_id": 11,
+      "status": "reserved"
     }
   }
 }
