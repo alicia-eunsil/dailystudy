@@ -97,6 +97,10 @@
     "2026-12-23": {
       "lesson_id": 8,
       "status": "sent"
+    },
+    "2026-12-24": {
+      "lesson_id": 9,
+      "status": "reserved"
     }
   }
 }
